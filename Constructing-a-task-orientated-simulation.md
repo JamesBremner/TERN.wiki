@@ -1,6 +1,6 @@
 This page describes how to use the TERN simulation engine to construct a task orientated simulation.
 
-The simulation will model an industrial process where product moves through machines that stop from time to time.  The machines are arranged in series, so that when a machine stops the product will accumulate in a queue just ahead of the stopped machine and machines later in the series will have to stop once they have exhausted their own product.
+The simulation will model an industrial process where product moves through machines that stop from time to time.  The machines are arranged in series, so that when a machine stops the product will accumulate in a queue just ahead of the stopped machine and machines later in the series will have to stop once they have exhausted their own product queue.
 
 The complete code for this simulation can be browsed at https://github.com/JamesBremner/TERN/tree/master/tst/stops
 
@@ -57,7 +57,11 @@ int cStoppingMachine::Delay( tern::cPlanet * planet )
 
 This complete the stopping machine model.
 
-Now we construct the simulation.  This requires a modest knowledge of C++. ( Code writing can be avoided, now that the stopping machine has been completed, by using the VASE graphical user interface )
+Now we construct the simulation.  This requires a modest knowledge of C++. Code writing can be avoided, now that the stopping machine has been completed, by using the VASE graphical user interface.
+
+![](https://github.com/JamesBremner/TERN/blob/master/docs/screenshots/stops_in_vase.PNG)
+
+However, VASE is not yet completely integrated with the latest version of TERN, so let's continue with the C++ code. 
 
 First, construct the machines.  I will use the same stopping parameters for all the machines
 
