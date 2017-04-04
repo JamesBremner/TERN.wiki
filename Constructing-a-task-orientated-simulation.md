@@ -4,7 +4,11 @@ The simulation will model an industrial process where product moves through mach
 
 The complete code for this simulation can be browsed at https://github.com/JamesBremner/TERN/tree/master/tst/stops
 
-The first step is to model the stopping machines.  This can be done by specializing the cDelay event handler
+The first step is to model the stopping machines.
+
+This can be done by writing a minimal amount of code, though it does require a moderate knowledge of how to use C++, especially object orientated programming ( OOP ) inheritance.
+
+The stopping machine is specialization of the cDelay event handler
 
 ```C++
 /** Simulate a machine that stops from time to time */
@@ -51,7 +55,11 @@ int cStoppingMachine::Delay( tern::cPlanet * planet )
 }
 ```
 
-This complete the stopping machine model.  Now we construct the simulation, first constructing the machines.  I will use the same stopping parameters for all the machines
+This complete the stopping machine model.
+
+Now we construct the simulation.  This requires a modest knowledge of C++. ( Code writing can be avoided, now that the stopping machine has been completed, by using the VASE graphical user interface )
+
+First, construct the machines.  I will use the same stopping parameters for all the machines
 
 ```C++
     int MeanSecsBetweenStops = 10;
@@ -70,7 +78,7 @@ We also need something to create the input production and absorb the finished pr
 
 ```C++
     task::cSource S1( "src1" );
-    task::cSource S1 S2( "src2" );
+    task::cSource  S2( "src2" );
     task::cSink   K{"sink"};
 ```
 
@@ -100,7 +108,7 @@ Now we can actually run the simulation
 tern::theSimulationEngine.Run();
 ```
 
-The simulation will run for 10 minutes, then output some statistics about the amount of production deliveree to the sink, maximum queue sizes, and delays.
+The simulation will run for 10 simulated minutes, then output some statistics about the amount of production delivered to the sink, maximum queue sizes, and delays.
 
 Since this models a random stopping process, one run is not very meaningful, except to show that the simulation has been correctly constructed.  To obtain statistically meaningful results the simulation must be run manu times and the results of individual runs collected and analysed.  This can be done by replacing the call to cTERN:Run() with
 
