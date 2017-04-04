@@ -116,7 +116,7 @@ Since this models a random stopping process, one run is not very meaningful, exc
 tern::theSimulationEngine.ReplicateRun( 100 );
 ```
 
-This will run the simulation 100 times and look after statically analysis and reporting.  The output looks like this:
+This will run the simulation 100 times and look after statistical analysis and reporting.  The output looks like this:
 
 <pre>
 Running 100 replications of the simulation ...
