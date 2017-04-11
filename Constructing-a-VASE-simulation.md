@@ -41,7 +41,7 @@ This will allow construction of models containing the built in event handlers.
 #endif
 </pre>
 
-* Add code to `TERN/models/model.h` and `TERN/models/model.cpp` to implement your specialized event handler.  This requires a good knowledge of C++.  The template files contain some advice, and you can look at the other models for examples.
+* Add code to the template files `TERN/models/yours/model.h` and `TERN/models/yours/model.cpp` to implement your specialized event handler.  This requires a good knowledge of C++.  The template files contain some advice, and you can look at the other models for examples.
 
 * Open the `tern_in_vase` project.
 * Set the defines to `_mingw_ tern_build yours`
