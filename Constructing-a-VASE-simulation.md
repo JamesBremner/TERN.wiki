@@ -21,6 +21,34 @@ This will allow construction of models containing the built in event handlers.
 * Display final report for event handler by left clicking on handler.  Report appears in status panel.
 * Display plot of event handler dynamic behaviour by left clicking on handler and selecting Plot from pop-up menu
 
+## Building a specialized VASE simulation
 
+* Select a name for your simulation.  For example, `yours`
+* Copy the folder `TERN/models/basic` to a new folder `TERN/models/yours`
+* Add to file `TERN/models/model.h`
 
+<pre>
+#ifdef yours
+#include "../models/yours/ModelFlowers.h"
+#endif
+</pre>
 
+* Add to file `TERN/models/model.cpp`
+
+<pre>
+#ifdef yours
+#include "../models/yours/ModelFlowers.cpp"
+#endif
+</pre>
+
+* Add code to `TERN/models/model.h` and `TERN/models/model.cpp` to implement your specialized event handler.  This requires a good knowledge of C++.  The template files contain some advice, and you can look at the other models for examples.
+
+* Open the `tern_in_vase` project.
+* Set the defines to `_mingw_ tern_build yours`
+* Build
+
+* Open the `vase` project
+* Set the defines to `WXWIDGETS _mingw_ yours`
+* Build
+
+* Run `bin/vase.exe`
