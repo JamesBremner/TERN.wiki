@@ -108,3 +108,10 @@ Some things to notice in the output from the unit test:
 * When machine2 stops, machine1 continues until the buffer in machine2 ( the output of machine1 ) passes the threshold
 * The stopped time ( also called operator time ) for machine1 is zero, but the blocked time is 28.
 * The queue size of machine2 is limited by the threshold value set for machine1
+
+## How to build the unit test
+
+* Download and install the CODE::BLOCKS IDE from http://www.codeblocks.org/downloads/26
+* Download and install the boost libraries from http://www.boost.org/
+* Clone this repository
+* The unit test code is in TERN\tern_in_console\models\stops
