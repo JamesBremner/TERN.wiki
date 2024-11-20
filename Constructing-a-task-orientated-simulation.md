@@ -2,7 +2,7 @@ This page describes how to use the TERN simulation engine to construct a task or
 
 The simulation will model an industrial process where product moves through machines that stop from time to time.  The machines are arranged in series, so that when a machine stops the product will accumulate in a queue just ahead of the stopped machine and machines later in the series will have to stop once they have exhausted their own product queue.
 
-The complete code for this simulation can be browsed at https://github.com/JamesBremner/TERN/tree/master/tst/stops
+The complete code for this simulation can be browsed at https://github.com/JamesBremner/TERN/tree/master/tern_in_console/models
 
 The first step is to model the stopping machines.
 
