@@ -31,3 +31,6 @@ To build VASE, assuming you have already built the unit tests
 * Select rebuild_vase
 
 * In the windows explorer browse to the bin folder and double click vase.exe
+
+![image](https://github.com/user-attachments/assets/f99ec96f-1cf9-44a3-85ef-9ba83c695043)
+
