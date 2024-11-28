@@ -5,20 +5,14 @@ VASE provides a graphical user interface for TERN simulations.  Once any special
 ## Building a basic VASE simulation
 This will allow construction of models containing the built in event handlers.
 
-* Open the `tern_in_vase` project.
-* Set the defines to `_mingw_ tern_build basic`
-* Build
-
-* Open the `vase` project
-* Set the defines to `WXWIDGETS _mingw_ basic`
-* Build
+* Build, following the instructions in https://github.com/JamesBremner/TERN/wiki/Build
 
 * Run `bin/vase.exe`
 * Add an event handler by right clicking on canvas and selecting event handler from drop down menu
 * Configure event handler parameters by left clicking on handler and selecting configure from pop-up menu 
-* Connect output of one event handler to input of second by left clicking on first, then right clicking on second and selecting Pipe from pop up menu.
-* Run simulation be selecting Simulate | Run from main menu
-* Display final report for event handler by left clicking on handler.  Report appears in status panel.
+* Connect output of one event handler to input of second by left clicking on first, then right clicking on second
+* Run simulation by selecting menu item `Simulate | Run`
+* Display final report for event handler by left clicking on handler.  
 * Display plot of event handler dynamic behaviour by left clicking on handler and selecting Plot from pop-up menu
 
 ## Building a specialized VASE simulation
