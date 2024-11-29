@@ -1,6 +1,7 @@
 VASE provides a graphical user interface for TERN simulations.  Once any specialized event handlers have been coded, the user can configure the simulation, run and analyse the results without writing any code and inspect graphs of the dynamic behaviour of the model
 
-![](https://github.com/JamesBremner/TERN/blob/master/docs/screenshots/stop_one_line.jpg)
+![image](https://github.com/user-attachments/assets/9dfde894-ccdc-4557-9e47-57f7f3a2d59d)
+
 
 ## Building a basic VASE simulation
 This will allow construction of models containing the built in event handlers.
@@ -9,11 +10,11 @@ This will allow construction of models containing the built in event handlers.
 
 * Run `bin/vase.exe`
 * Add an event handler by right clicking on canvas and selecting event handler from drop down menu
-* Configure event handler parameters by left clicking on handler and selecting configure from pop-up menu 
+* Configure event handler parameters by right clicking on handler and selecting configure from pop-up menu 
 * Connect output of one event handler to input of second by left clicking on first, then right clicking on second
 * Run simulation by selecting menu item `Simulate | Run`
 * Display final report for event handler by left clicking on handler.  
-* Display plot of event handler dynamic behaviour by left clicking on handler and selecting Plot from pop-up menu
+* Display plot of event handler dynamic behaviour by right clicking on handler and selecting Plot from pop-up menu
 
 ## Building a specialized VASE simulation
 
